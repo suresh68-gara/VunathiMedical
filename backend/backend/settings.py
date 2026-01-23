@@ -28,6 +28,8 @@ INSTALLED_APPS = [
     'user',
     # delivery
     'delivery',
+    # accounts
+    'accounts',
 ]
 
 MIDDLEWARE = [
